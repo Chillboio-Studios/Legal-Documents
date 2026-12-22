@@ -35,13 +35,13 @@ Current intended distribution channels reflected in the platform terms:
 
 ## Website build
 
-The site is built with [MkDocs](https://www.mkdocs.org/) and the [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) theme.
+The site is built with [Zensical](https://zensical.org/) (the maintained successor to Material for MkDocs, using the classic Material-compatible theme variant). The project keeps the standard `mkdocs.yml` configuration format, so a plain MkDocs + Material build (`pip install mkdocs-material && mkdocs build`) remains a working fallback.
 
 Local development:
 
 ```bash
 pip install -r requirements.txt
-mkdocs serve
+zensical serve
 ```
 
 Then open http://127.0.0.1:8000. Edits to files in `docs/` hot-reload.
@@ -49,12 +49,12 @@ Then open http://127.0.0.1:8000. Edits to files in `docs/` hot-reload.
 Production build (validates links strictly; output in `site/`):
 
 ```bash
-mkdocs build --strict
+zensical build --strict
 ```
 
 ## Deployment
 
-Deployment is automatic. Pushing to `main` triggers the GitHub Actions workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which builds the site with `mkdocs build --strict` and publishes it to GitHub Pages. The custom domain is provided by [`docs/CNAME`](docs/CNAME).
+Deployment is automatic. Pushing to `main` triggers the GitHub Actions workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which builds the site with `zensical build --strict` and publishes it to GitHub Pages. The custom domain is provided by [`docs/CNAME`](docs/CNAME).
 
 One-time GitHub setup required (repository owner):
 
@@ -70,7 +70,7 @@ These are the operative public versions of the CStudios legal documents. They mu
 - operational practices change, including credential encryption, age-verification image purging, retention periods, backup behavior, account-deletion methods, or contact deliverability;
 - distribution channels or platform requirements change.
 
-When editing, keep internal links as relative markdown links (e.g. `[Master Privacy Policy](../privacy/index.md)`) so both GitHub browsing and the built website resolve them. `mkdocs build --strict` fails on broken links, and the deploy workflow runs it on every push.
+When editing, keep internal links as relative markdown links (e.g. `[Master Privacy Policy](../privacy/index.md)`) so both GitHub browsing and the built website resolve them. `zensical build --strict` fails on broken links, and the deploy workflow runs it on every push.
 
 ## Contact
 
