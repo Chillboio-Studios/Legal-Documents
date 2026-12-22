@@ -14,12 +14,12 @@ The Services include DawnChat, BeSafe Network, CreatorPlaza, SecondDawnVR, Creat
 
 This policy is supplemented by:
 
-1. [DawnChat Privacy Notice](<001-DawnChat-Privacy-Notice.md>)
-2. [BeSafe Network Privacy Notice](<002-BeSafe-Network-Privacy-Notice.md>)
-3. [CreatorPlaza Privacy Notice](<003-CreatorPlaza-Privacy-Notice.md>)
-4. [SecondDawnVR Privacy Notice](<004-SecondDawnVR-Privacy-Notice.md>)
-5. [CreatorPlaza Bots Privacy Notice](<005-CreatorPlaza-Bots-Privacy-Notice.md>)
-6. [Chillboio Cloud Platform Privacy Notice](<006-Chillboio-Cloud-Platform-Privacy-Notice.md>)
+1. [DawnChat Privacy Notice](dawnchat.md)
+2. [BeSafe Network Privacy Notice](besafe-network.md)
+3. [CreatorPlaza Privacy Notice](creatorplaza.md)
+4. [SecondDawnVR Privacy Notice](seconddawnvr.md)
+5. [CreatorPlaza Bots Privacy Notice](creatorplaza-bots.md)
+6. [Chillboio Cloud Platform Privacy Notice](chillboio-cloud-platform.md)
 
 If a platform Privacy Notice conflicts with this Master Privacy Policy for a platform-specific practice, the platform Privacy Notice controls for that Service.
 
@@ -135,7 +135,7 @@ You can also use product controls where available to edit profile information, d
 
 ### 10.1 Account and associated-data deletion
 
-Where a Service allows account creation, users may request deletion of the account and associated data through a readily discoverable in-app account-deletion control, through the account-deletion web resource linked from applicable store listings or legal-document pages, or by emailing **administration@chillboiostudios.com** with the subject line **"Account Deletion Request"**. Additional instructions are available in the [Account and Data Deletion resource](<../Account-Deletion.md>).
+Where a Service allows account creation, users may request deletion of the account and associated data through a readily discoverable in-app account-deletion control, through the account-deletion web resource linked from applicable store listings or legal-document pages, or by emailing **administration@chillboiostudios.com** with the subject line **"Account Deletion Request"**. Additional instructions are available in the [Account and Data Deletion resource](../account-deletion.md).
 
 Account deletion means deletion rather than temporary deactivation or freezing. When an account is deleted, we delete or de-identify associated personal information within a reasonable period, except information that must be retained for security, fraud prevention, abuse prevention, legal compliance, financial or tax records, dispute resolution, enforcement of agreements, or protection of other users. Backup copies are deleted as backup systems rotate. Content already shared with others, public safety records, proportionate enforcement records, and legally required records may be retained as described in this policy and the applicable platform Privacy Notice.
 

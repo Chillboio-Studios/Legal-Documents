@@ -9,9 +9,9 @@
 
 ## 1. Relationship to the Master Terms
 
-These CreatorPlaza Service Terms supplement the [CStudios Master Terms of Service](<000-CStudios-Master-Terms-of-Service.md>). They apply to the CreatorPlaza marketplace, listings, digital goods, creator stores, purchases, payouts, reviews, download systems, license delivery, and related services.
+These CreatorPlaza Service Terms supplement the [CStudios Master Terms of Service](index.md). They apply to the CreatorPlaza marketplace, listings, digital goods, creator stores, purchases, payouts, reviews, download systems, license delivery, and related services.
 
-Privacy practices are described in the [CreatorPlaza Privacy Notice](<../Privacy Policy/003-CreatorPlaza-Privacy-Notice.md>). Conduct rules are described in the [CreatorPlaza Community and Content Guidelines](<../Community Guidelines/003-CreatorPlaza-Community-and-Content-Guidelines.md>).
+Privacy practices are described in the [CreatorPlaza Privacy Notice](../privacy/creatorplaza.md). Conduct rules are described in the [CreatorPlaza Community and Content Guidelines](../guidelines/creatorplaza.md).
 
 ## 2. Marketplace Role
 

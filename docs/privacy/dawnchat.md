@@ -7,7 +7,7 @@
 **Applies to:** DawnChat  
 **Contact:** administration@chillboiostudios.com  
 
-This notice supplements the [CStudios Master Privacy Policy](<000-CStudios-Master-Privacy-Policy.md>) and explains privacy practices specific to DawnChat.
+This notice supplements the [CStudios Master Privacy Policy](index.md) and explains privacy practices specific to DawnChat.
 
 ## 1. Information We Collect
 
@@ -83,7 +83,7 @@ You may edit profile information, adjust notification settings, leave servers, b
 
 Account deletion does not necessarily erase content already shared with others, legally required records, financial records, or proportionate enforcement records.
 
-Account deletion instructions, including the email-based external deletion method, are available in the [Account and Data Deletion resource](<../Account-Deletion.md>).
+Account deletion instructions, including the email-based external deletion method, are available in the [Account and Data Deletion resource](../account-deletion.md).
 
 ## 7. Contact
 

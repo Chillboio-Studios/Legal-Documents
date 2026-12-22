@@ -7,7 +7,7 @@
 **Applies to:** SecondDawnVR  
 **Contact:** administration@chillboiostudios.com  
 
-These guidelines supplement the [CStudios Master Community and Content Guidelines](<000-CStudios-Master-Community-and-Content-Guidelines.md>) for SecondDawnVR.
+These guidelines supplement the [CStudios Master Community and Content Guidelines](index.md) for SecondDawnVR.
 
 ## 1. Immersive Conduct
 

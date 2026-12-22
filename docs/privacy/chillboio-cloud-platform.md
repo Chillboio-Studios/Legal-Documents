@@ -7,7 +7,7 @@
 **Applies to:** Chillboio Cloud Platform  
 **Contact:** administration@chillboiostudios.com  
 
-This notice supplements the [CStudios Master Privacy Policy](<000-CStudios-Master-Privacy-Policy.md>) and explains privacy practices specific to Chillboio Cloud Platform.
+This notice supplements the [CStudios Master Privacy Policy](index.md) and explains privacy practices specific to Chillboio Cloud Platform.
 
 ## 1. Information We Collect
 
@@ -63,7 +63,7 @@ We use technical and organizational controls designed to protect infrastructure,
 
 Customers may export or delete supported workloads, configure resource-level access, revoke credentials, close accounts, and submit privacy requests. End users of a customer application should normally contact that customer first, because the customer controls the application and its data.
 
-Account deletion instructions, including the email-based external deletion method, are available in the [Account and Data Deletion resource](<../Account-Deletion.md>).
+Account deletion instructions, including the email-based external deletion method, are available in the [Account and Data Deletion resource](../account-deletion.md).
 
 ## 9. Contact
 

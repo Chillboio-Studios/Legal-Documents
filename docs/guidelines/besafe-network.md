@@ -7,7 +7,7 @@
 **Applies to:** BeSafe Network  
 **Contact:** administration@chillboiostudios.com  
 
-These guidelines supplement the [CStudios Master Community and Content Guidelines](<000-CStudios-Master-Community-and-Content-Guidelines.md>) for BeSafe Network.
+These guidelines supplement the [CStudios Master Community and Content Guidelines](index.md) for BeSafe Network.
 
 ## 1. Good-Faith Safety Use
 

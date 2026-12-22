@@ -1,0 +1,82 @@
+site_name: CStudios Legal
+site_description: Terms of Service, Privacy Policy, and Community Guidelines for CStudios (Chillboio Studios) platforms
+site_url: https://legal.chillboiostudios.com
+repo_url: https://github.com/Chillboio-Studios/Legal-Documents
+docs_dir: docs
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme)"
+      scheme: default
+      primary: deep purple
+      accent: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: deep purple
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+    - search.share
+    - content.action.view
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - stylesheets/extra.css
+
+copyright: Copyright &copy; CStudios / Chillboio Studios. All rights reserved.
+
+nav:
+  - Home: index.md
+  - Terms of Service:
+      - Master Terms of Service: terms/index.md
+      - DawnChat: terms/dawnchat.md
+      - BeSafe Network: terms/besafe-network.md
+      - CreatorPlaza: terms/creatorplaza.md
+      - SecondDawnVR: terms/seconddawnvr.md
+      - CreatorPlaza Bots: terms/creatorplaza-bots.md
+      - Chillboio Cloud Platform: terms/chillboio-cloud-platform.md
+  - Privacy:
+      - Master Privacy Policy: privacy/index.md
+      - DawnChat: privacy/dawnchat.md
+      - BeSafe Network: privacy/besafe-network.md
+      - CreatorPlaza: privacy/creatorplaza.md
+      - SecondDawnVR: privacy/seconddawnvr.md
+      - CreatorPlaza Bots: privacy/creatorplaza-bots.md
+      - Chillboio Cloud Platform: privacy/chillboio-cloud-platform.md
+  - Community Guidelines:
+      - Master Guidelines: guidelines/index.md
+      - DawnChat: guidelines/dawnchat.md
+      - BeSafe Network: guidelines/besafe-network.md
+      - CreatorPlaza: guidelines/creatorplaza.md
+      - SecondDawnVR: guidelines/seconddawnvr.md
+      - CreatorPlaza Bots: guidelines/creatorplaza-bots.md
+      - Chillboio Cloud Platform: guidelines/chillboio-cloud-platform.md
+  - Account & Data Deletion: account-deletion.md

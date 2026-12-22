@@ -7,7 +7,7 @@
 **Applies to:** CreatorPlaza Bots  
 **Contact:** administration@chillboiostudios.com  
 
-These guidelines supplement the [CStudios Master Community and Content Guidelines](<000-CStudios-Master-Community-and-Content-Guidelines.md>) for CreatorPlaza Bots.
+These guidelines supplement the [CStudios Master Community and Content Guidelines](index.md) for CreatorPlaza Bots.
 
 ## 1. Legitimate Bot Purpose
 

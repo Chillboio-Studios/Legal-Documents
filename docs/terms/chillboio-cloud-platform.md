@@ -9,9 +9,9 @@
 
 ## 1. Relationship to the Master Terms
 
-These Chillboio Cloud Platform Service Terms supplement the [CStudios Master Terms of Service](<000-CStudios-Master-Terms-of-Service.md>). They apply to compute, storage, databases, networking, deployments, containers, object storage, backups, DNS, control panels, APIs, infrastructure automation, and related cloud services.
+These Chillboio Cloud Platform Service Terms supplement the [CStudios Master Terms of Service](index.md). They apply to compute, storage, databases, networking, deployments, containers, object storage, backups, DNS, control panels, APIs, infrastructure automation, and related cloud services.
 
-Privacy practices are described in the [Chillboio Cloud Platform Privacy Notice](<../Privacy Policy/006-Chillboio-Cloud-Platform-Privacy-Notice.md>). Acceptable-use rules are described in the [Chillboio Cloud Platform Community and Content Guidelines](<../Community Guidelines/006-Chillboio-Cloud-Platform-Community-and-Content-Guidelines.md>).
+Privacy practices are described in the [Chillboio Cloud Platform Privacy Notice](../privacy/chillboio-cloud-platform.md). Acceptable-use rules are described in the [Chillboio Cloud Platform Community and Content Guidelines](../guidelines/chillboio-cloud-platform.md).
 
 ## 2. Service Description and Customer Control
 

@@ -1,0 +1,11 @@
+/* CStudios legal site minor adjustments */
+
+/* Keep legal document metadata blocks compact */
+.md-typeset p {
+  overflow-wrap: break-word;
+}
+
+/* Widen tables slightly for the document index */
+.md-typeset table:not([class]) {
+  font-size: 0.72rem;
+}

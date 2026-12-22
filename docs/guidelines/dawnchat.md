@@ -7,7 +7,7 @@
 **Applies to:** DawnChat  
 **Contact:** administration@chillboiostudios.com  
 
-These guidelines supplement the [CStudios Master Community and Content Guidelines](<000-CStudios-Master-Community-and-Content-Guidelines.md>) for DawnChat.
+These guidelines supplement the [CStudios Master Community and Content Guidelines](index.md) for DawnChat.
 
 ## 1. Community Standards
 

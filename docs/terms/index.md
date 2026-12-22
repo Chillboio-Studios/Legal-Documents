@@ -29,16 +29,16 @@ If you use a Service on behalf of a company, organization, server, community, or
 
 These Master Terms are the foundation for all CStudios Services. Each platform may also have Service Terms that supplement these Master Terms for that platform's specific features:
 
-1. [DawnChat Service Terms](<001-DawnChat-Service-Terms.md>)
-2. [BeSafe Network Service Terms](<002-BeSafe-Network-Service-Terms.md>)
-3. [CreatorPlaza Service Terms](<003-CreatorPlaza-Service-Terms.md>)
-4. [SecondDawnVR Service Terms](<004-SecondDawnVR-Service-Terms.md>)
-5. [CreatorPlaza Bots Service Terms](<005-CreatorPlaza-Bots-Service-Terms.md>)
-6. [Chillboio Cloud Platform Service Terms](<006-Chillboio-Cloud-Platform-Service-Terms.md>)
+1. [DawnChat Service Terms](dawnchat.md)
+2. [BeSafe Network Service Terms](besafe-network.md)
+3. [CreatorPlaza Service Terms](creatorplaza.md)
+4. [SecondDawnVR Service Terms](seconddawnvr.md)
+5. [CreatorPlaza Bots Service Terms](creatorplaza-bots.md)
+6. [Chillboio Cloud Platform Service Terms](chillboio-cloud-platform.md)
 
 If a Service Terms document conflicts with these Master Terms, the Service Terms control only for that Service and only to the extent of the conflict. The remainder of the Agreement continues to apply.
 
-Privacy practices are described in the [Master Privacy Policy](<../Privacy Policy/000-CStudios-Master-Privacy-Policy.md>) and the applicable platform Privacy Notices. Conduct rules are described in the [Master Community and Content Guidelines](<../Community Guidelines/000-CStudios-Master-Community-and-Content-Guidelines.md>) and applicable platform guidelines.
+Privacy practices are described in the [Master Privacy Policy](../privacy/index.md) and the applicable platform Privacy Notices. Conduct rules are described in the [Master Community and Content Guidelines](../guidelines/index.md) and applicable platform guidelines.
 
 ## 3. Eligibility and Accounts
 
@@ -231,7 +231,7 @@ Upon termination, relevant licenses and access rights end. We may delete or disa
 
 ## 15. Privacy and Data Protection
 
-Your use of the Services is subject to the [Master Privacy Policy](<../Privacy Policy/000-CStudios-Master-Privacy-Policy.md>) and applicable platform Privacy Notices. You are responsible for providing any notices and obtaining any permissions required for personal information you submit about other people.
+Your use of the Services is subject to the [Master Privacy Policy](../privacy/index.md) and applicable platform Privacy Notices. You are responsible for providing any notices and obtaining any permissions required for personal information you submit about other people.
 
 For customer-hosted content or end-user data processed through CreatorPlaza Bots or Chillboio Cloud Platform, the customer may act as the data controller or business and CStudios may act as a processor or service provider as described in the applicable Privacy Notice.
 

@@ -7,7 +7,7 @@
 **Applies to:** Chillboio Cloud Platform  
 **Contact:** administration@chillboiostudios.com  
 
-These guidelines supplement the [CStudios Master Community and Content Guidelines](<000-CStudios-Master-Community-and-Content-Guidelines.md>) for Chillboio Cloud Platform.
+These guidelines supplement the [CStudios Master Community and Content Guidelines](index.md) for Chillboio Cloud Platform.
 
 ## 1. Lawful Hosted Content
 

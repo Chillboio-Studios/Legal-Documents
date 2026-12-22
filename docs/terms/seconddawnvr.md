@@ -9,9 +9,9 @@
 
 ## 1. Relationship to the Master Terms
 
-These SecondDawnVR Service Terms supplement the [CStudios Master Terms of Service](<000-CStudios-Master-Terms-of-Service.md>). They apply to the SecondDawnVR client, multiplayer services, user-generated worlds and avatars, asset systems, instances, events, social features, creator tools, APIs, desktop and virtual-reality features, and related services.
+These SecondDawnVR Service Terms supplement the [CStudios Master Terms of Service](index.md). They apply to the SecondDawnVR client, multiplayer services, user-generated worlds and avatars, asset systems, instances, events, social features, creator tools, APIs, desktop and virtual-reality features, and related services.
 
-Privacy practices are described in the [SecondDawnVR Privacy Notice](<../Privacy Policy/004-SecondDawnVR-Privacy-Notice.md>). Conduct rules are described in the [SecondDawnVR Community and Content Guidelines](<../Community Guidelines/004-SecondDawnVR-Community-and-Content-Guidelines.md>).
+Privacy practices are described in the [SecondDawnVR Privacy Notice](../privacy/seconddawnvr.md). Conduct rules are described in the [SecondDawnVR Community and Content Guidelines](../guidelines/seconddawnvr.md).
 
 ## 2. Service Description and Experimental Features
 

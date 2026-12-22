@@ -9,9 +9,9 @@
 
 ## 1. Relationship to the Master Terms
 
-These DawnChat Service Terms supplement the [CStudios Master Terms of Service](<000-CStudios-Master-Terms-of-Service.md>). They apply to DawnChat websites, applications, APIs, servers, channels, direct messages, voice/video features, bots, webhooks, discovery features, and related services. Capitalized terms not defined here have the meanings in the Master Terms. If these Service Terms conflict with the Master Terms, these Service Terms control for DawnChat only to the extent of the conflict.
+These DawnChat Service Terms supplement the [CStudios Master Terms of Service](index.md). They apply to DawnChat websites, applications, APIs, servers, channels, direct messages, voice/video features, bots, webhooks, discovery features, and related services. Capitalized terms not defined here have the meanings in the Master Terms. If these Service Terms conflict with the Master Terms, these Service Terms control for DawnChat only to the extent of the conflict.
 
-Privacy practices are described in the [DawnChat Privacy Notice](<../Privacy Policy/001-DawnChat-Privacy-Notice.md>). Conduct rules are described in the [DawnChat Community and Content Guidelines](<../Community Guidelines/001-DawnChat-Community-and-Content-Guidelines.md>).
+Privacy practices are described in the [DawnChat Privacy Notice](../privacy/dawnchat.md). Conduct rules are described in the [DawnChat Community and Content Guidelines](../guidelines/dawnchat.md).
 
 ## 2. Service Description
 

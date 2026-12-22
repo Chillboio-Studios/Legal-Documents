@@ -7,7 +7,7 @@
 **Applies to:** CreatorPlaza  
 **Contact:** administration@chillboiostudios.com  
 
-These guidelines supplement the [CStudios Master Community and Content Guidelines](<000-CStudios-Master-Community-and-Content-Guidelines.md>) for CreatorPlaza.
+These guidelines supplement the [CStudios Master Community and Content Guidelines](index.md) for CreatorPlaza.
 
 ## 1. Honest Listings
 

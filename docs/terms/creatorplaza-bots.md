@@ -9,9 +9,9 @@
 
 ## 1. Relationship to the Master Terms
 
-These CreatorPlaza Bots Service Terms supplement the [CStudios Master Terms of Service](<000-CStudios-Master-Terms-of-Service.md>). They apply to the CreatorPlaza Bots builder, bot templates, custom commands, workflow modules, Discord bot hosting, custom bot tokens, runtime logs, sharing features, free and premium quotas, and related services.
+These CreatorPlaza Bots Service Terms supplement the [CStudios Master Terms of Service](index.md). They apply to the CreatorPlaza Bots builder, bot templates, custom commands, workflow modules, Discord bot hosting, custom bot tokens, runtime logs, sharing features, free and premium quotas, and related services.
 
-Privacy practices are described in the [CreatorPlaza Bots Privacy Notice](<../Privacy Policy/005-CreatorPlaza-Bots-Privacy-Notice.md>). Conduct rules are described in the [CreatorPlaza Bots Community and Content Guidelines](<../Community Guidelines/005-CreatorPlaza-Bots-Community-and-Content-Guidelines.md>).
+Privacy practices are described in the [CreatorPlaza Bots Privacy Notice](../privacy/creatorplaza-bots.md). Conduct rules are described in the [CreatorPlaza Bots Community and Content Guidelines](../guidelines/creatorplaza-bots.md).
 
 ## 2. Service Description
 

@@ -12,12 +12,12 @@ These Master Community and Content Guidelines set the minimum conduct and conten
 
 The platform-specific guidelines supplement these rules:
 
-1. [DawnChat Community and Content Guidelines](<001-DawnChat-Community-and-Content-Guidelines.md>)
-2. [BeSafe Network Community and Content Guidelines](<002-BeSafe-Network-Community-and-Content-Guidelines.md>)
-3. [CreatorPlaza Community and Content Guidelines](<003-CreatorPlaza-Community-and-Content-Guidelines.md>)
-4. [SecondDawnVR Community and Content Guidelines](<004-SecondDawnVR-Community-and-Content-Guidelines.md>)
-5. [CreatorPlaza Bots Community and Content Guidelines](<005-CreatorPlaza-Bots-Community-and-Content-Guidelines.md>)
-6. [Chillboio Cloud Platform Community and Content Guidelines](<006-Chillboio-Cloud-Platform-Community-and-Content-Guidelines.md>)
+1. [DawnChat Community and Content Guidelines](dawnchat.md)
+2. [BeSafe Network Community and Content Guidelines](besafe-network.md)
+3. [CreatorPlaza Community and Content Guidelines](creatorplaza.md)
+4. [SecondDawnVR Community and Content Guidelines](seconddawnvr.md)
+5. [CreatorPlaza Bots Community and Content Guidelines](creatorplaza-bots.md)
+6. [Chillboio Cloud Platform Community and Content Guidelines](chillboio-cloud-platform.md)
 
 Community owners may enforce stricter rules for their own spaces, but may not use CStudios tools to facilitate violations of these minimum standards.
 
@@ -80,7 +80,7 @@ Do not send bulk unsolicited messages, invitations, or promotions; manipulate en
 
 ## 13. Intellectual Property and Stolen Content
 
-Only upload, sell, distribute, or use content you own or have permission to use. Do not upload stolen, ripped, leaked, cracked, pirated, or otherwise infringing content. Do not remove copyright notices, misrepresent authorship, or evade takedowns. Rights holders may submit copyright notices as described in the [Master Terms of Service](<../Terms Of Service/000-CStudios-Master-Terms-of-Service.md>). Repeat infringers may lose access to some or all Services.
+Only upload, sell, distribute, or use content you own or have permission to use. Do not upload stolen, ripped, leaked, cracked, pirated, or otherwise infringing content. Do not remove copyright notices, misrepresent authorship, or evade takedowns. Rights holders may submit copyright notices as described in the [Master Terms of Service](../terms/index.md). Repeat infringers may lose access to some or all Services.
 
 ## 14. Misleading Content, Impersonation, and Deception
 

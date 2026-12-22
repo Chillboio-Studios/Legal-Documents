@@ -7,7 +7,7 @@
 **Applies to:** CreatorPlaza Bots  
 **Contact:** administration@chillboiostudios.com  
 
-This notice supplements the [CStudios Master Privacy Policy](<000-CStudios-Master-Privacy-Policy.md>) and explains privacy practices specific to CreatorPlaza Bots.
+This notice supplements the [CStudios Master Privacy Policy](index.md) and explains privacy practices specific to CreatorPlaza Bots.
 
 ## 1. Information We Collect
 
@@ -55,7 +55,7 @@ End-user data retained inside a customer-controlled bot configuration is the cus
 
 You may edit or delete bot configurations, stop deployments, remove or rotate tokens, revoke Discord permissions, delete shared templates, and close your account where controls are available. Privacy requests may be sent as described in the Master Privacy Policy, but end users should usually contact the bot operator first because the operator controls how the bot is configured.
 
-Account deletion instructions, including the email-based external deletion method, are available in the [Account and Data Deletion resource](<../Account-Deletion.md>).
+Account deletion instructions, including the email-based external deletion method, are available in the [Account and Data Deletion resource](../account-deletion.md).
 
 ## 8. Contact
 

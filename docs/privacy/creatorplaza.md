@@ -7,7 +7,7 @@
 **Applies to:** CreatorPlaza  
 **Contact:** administration@chillboiostudios.com  
 
-This notice supplements the [CStudios Master Privacy Policy](<000-CStudios-Master-Privacy-Policy.md>) and explains privacy practices specific to CreatorPlaza.
+This notice supplements the [CStudios Master Privacy Policy](index.md) and explains privacy practices specific to CreatorPlaza.
 
 ## 1. Information We Collect
 
@@ -49,7 +49,7 @@ Sellers may receive limited buyer information necessary for delivery, support, t
 
 Buyers and sellers may update account or store information, manage listings, close accounts where available, and submit privacy requests. Certain transaction, tax, fraud-prevention, dispute, license-delivery, and enforcement records must be retained even if an account is closed.
 
-Account deletion instructions, including the email-based external deletion method, are available in the [Account and Data Deletion resource](<../Account-Deletion.md>).
+Account deletion instructions, including the email-based external deletion method, are available in the [Account and Data Deletion resource](../account-deletion.md).
 
 ## 7. Contact
 

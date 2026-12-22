@@ -9,9 +9,9 @@
 
 ## 1. Relationship to the Master Terms
 
-These BeSafe Network Service Terms supplement the [CStudios Master Terms of Service](<000-CStudios-Master-Terms-of-Service.md>). They apply to the BeSafe website, dashboard, core Discord bot, custom Discord bot client hosting, VRChat scanner and group integrations, global and custom banlists, reputation systems, age-verification terminal, emergency controls, reporting and appeal systems, Developer API, and related services.
+These BeSafe Network Service Terms supplement the [CStudios Master Terms of Service](index.md). They apply to the BeSafe website, dashboard, core Discord bot, custom Discord bot client hosting, VRChat scanner and group integrations, global and custom banlists, reputation systems, age-verification terminal, emergency controls, reporting and appeal systems, Developer API, and related services.
 
-Privacy practices are described in the [BeSafe Network Privacy Notice](<../Privacy Policy/002-BeSafe-Network-Privacy-Notice.md>). Conduct rules are described in the [BeSafe Network Community and Content Guidelines](<../Community Guidelines/002-BeSafe-Network-Community-and-Content-Guidelines.md>).
+Privacy practices are described in the [BeSafe Network Privacy Notice](../privacy/besafe-network.md). Conduct rules are described in the [BeSafe Network Community and Content Guidelines](../guidelines/besafe-network.md).
 
 ## 2. Nature of the Service
 

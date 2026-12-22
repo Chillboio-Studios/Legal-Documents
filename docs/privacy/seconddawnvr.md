@@ -7,7 +7,7 @@
 **Applies to:** SecondDawnVR  
 **Contact:** administration@chillboiostudios.com  
 
-This notice supplements the [CStudios Master Privacy Policy](<000-CStudios-Master-Privacy-Policy.md>) and explains privacy practices specific to SecondDawnVR.
+This notice supplements the [CStudios Master Privacy Policy](index.md) and explains privacy practices specific to SecondDawnVR.
 
 ## 1. Information We Collect
 
@@ -61,7 +61,7 @@ User-generated content is retained while published or stored through the Service
 
 You may adjust privacy, blocking, muting, personal-space, content visibility, and instance settings where available. You may delete eligible content or request account deletion, subject to backup, legal, safety, and shared-content retention.
 
-Account deletion instructions, including the email-based external deletion method, are available in the [Account and Data Deletion resource](<../Account-Deletion.md>).
+Account deletion instructions, including the email-based external deletion method, are available in the [Account and Data Deletion resource](../account-deletion.md).
 
 ## 8. Contact
 

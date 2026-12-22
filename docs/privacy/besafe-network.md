@@ -7,7 +7,7 @@
 **Applies to:** BeSafe Network  
 **Contact:** administration@chillboiostudios.com  
 
-This notice supplements the [CStudios Master Privacy Policy](<000-CStudios-Master-Privacy-Policy.md>) and explains privacy practices specific to BeSafe Network.
+This notice supplements the [CStudios Master Privacy Policy](index.md) and explains privacy practices specific to BeSafe Network.
 
 ## 1. Information We Collect
 
@@ -104,7 +104,7 @@ You may request access, correction, deletion, or review of personal information 
 
 You may revoke integrations, remove custom bot tokens, disconnect groups or servers, rotate keys, or stop using the Service. Some enforcement records may remain after disconnection.
 
-Account deletion instructions, including the email-based external deletion method, are available in the [Account and Data Deletion resource](<../Account-Deletion.md>).
+Account deletion instructions, including the email-based external deletion method, are available in the [Account and Data Deletion resource](../account-deletion.md).
 
 ## 10. Contact
 
